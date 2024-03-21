@@ -7,7 +7,7 @@
 ## Songs. 
 * Users should be able to view all Songs.  
 * Logged in users should be able to upload songs.  
-* Logged in users be able to update their uploaded songs.  
+* Logged in users should be able to update their uploaded songs.  
 * Logged in user should be able to delete their uploaded songs.  
 
 ## Comments. 
@@ -23,8 +23,8 @@
 
 
 ## Playlists. 
-* Logged in should be able to view all of their playlists.  
-* Logged in should be able to add a song to one of their playlists.  
-* Logged in should be able to remove a song from a playlist.  
+* Logged in users should be able to view all of their playlists.  
+* Logged in users should be able to add a song to one of their playlists.  
+* Logged in users should be able to remove a song from a playlist.  
 
 
