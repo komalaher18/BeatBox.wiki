@@ -1,28 +1,28 @@
 # BeatBox:  
 
-# Auth-Me/User:  
+## Auth-Me/User:  
 * User should be able to login, sign up, and logout his account.  
 * In case of invalid credentials, corresponding error message will get displayed.  
 
-# Songs. 
+## Songs. 
 * Users should be able to view all Songs.  
 * Logged in users should be able to upload songs.  
 * Logged in users be able to update their uploaded songs.  
 * Logged in user should be able to delete their uploaded songs.  
 
-# Comments. 
+## Comments. 
 * Logged in users should be able to view all comments on a song.   
 * Logged in users should be able to create new comments on a song.  
 * Logged in users should be able to update their comments on a song.  
 * Logged in users should be able to delete their comment from a song.  
 
-# Likes. 
+## Likes. 
 * Logged in users should be able to view the likes on a song.  
 * Logged in users should be able to like a song.  
 * Logged in users should be able to unlike a song.  
 
 
-# Playlists. 
+## Playlists. 
 * Logged in should be able to view all of their playlists.  
 * Logged in should be able to add a song to one of their playlists.  
 * Logged in should be able to remove a song from a playlist.  
