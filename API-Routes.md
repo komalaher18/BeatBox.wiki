@@ -5,66 +5,50 @@ Login - app.route('/') Invalid Credentials: Error message: "Access Denied" Statu
 
 Delete - app.route('/', methods="DELETE')
 
-Photos-
-Users should be able to view all posted photos :
-app.route('/')
+## Songs.  
+* Users should be able to view all Songs.  
+app.route('/api/songs'). 
 
-Get details of a photo by id :
-app.route('/int:id')
+* Logged in users should be able to upload songs.  
+app.route('/api/songs/upload)', methods=["POST"]). 
 
-Get photos for the logged in user. :
-app.route('/current')
+* Logged in users should be able to update their uploaded songs.  
+app.route('/api/songs/:songId', methods=["PUT"]). 
 
-Users should be able to create new photo :
-app.route('/new/<int:user_id)', methods=["POST"])
+* Logged in user should be able to delete their uploaded songs.  
+app.route('/api/songs/:songId', methods=["DELETE']). 
 
-Users should be able to update their photos :
-app.route('/update/int:id', methods=["PUT"])
 
-Users should be able to delete a photo by id :
-app.route('/int:id', methods=["DELETE'])
+## Comments.  
+* Users should be able to view all comments on a song.  
+app.route("/api/songs/:songId/comments", methods=["GET"]). 
 
-Albums-
-Logged in user should be able to view all albums :
-app.route('/all')
+* Logged in users should be able to create new comments on a song.  
+app.route("/api/songs/:songId/postComment", methods=["POST"]). 
 
-Logged in user should be able to view details of all the photos present in an album by using album id :
-app.route('/int:id')
+* Logged in users should be able to update their comment on a song. 
+app.route("/api/songs/:songId/comments/:commentId", methods=["PUT"]). 
 
-Logged in users should be able to create new albums :
-app.route("/new", methods=["GET","POST"])
+* Logged in users should be able to delete their comment from a song.  
+app.route("/api/songs/:songId/comments/:commentId", methods=["DELETE"]). 
 
-Logged in users should be able to update an album by id :
-app.route('/update/int:id', methods=['GET','PUT'])
 
-Logged in users should be able to delete a photo from an album using photo id and album id :
-app.route('/delete/int:albumId/int:photoId', methods=['GET','DELETE'])
+## Likes.  
+* Users should be able to view the likes on a song.  
+app.route("/api/likes/songs/:songId", methods=["GET"]).   
 
-Logged in user should be able to add a photo to an album :
-app.route('/add/int:albumId/int:photoId', methods=['GET','POST'])
+* Logged in users should be able to like a song.  
+app.route("/api/likes/songs/:songId/like", methods=["POST"]).  
 
-Logged in user should be able to delete an album by id :
-app.route('/delete/int:id', methods=['GET','DELETE'])
+* Logged in users should be able to unlike a song. 
+app.route("/api/likes/songs/:songId/unlike", methods=["DELETE"]).  
 
-Comments-
-Users should be able to view all comments on a Photo :
-app.route("/int:photoId", methods=["GET"])
+## Playlists.  
+* Logged in should be able to view all of their playlists.  
+app.route("/api/playlists", methods=["GET"]).  
 
-Logged in user should be able to create new comments on a photo :
-app.route("/int:photoId/postComments", methods=["POST"])
+* Logged in should be able to add a song to one of their playlists.  
+app.route("/api/playlists/:playlistId", methods=["POST"]).  
 
-Logged in user should be able to update their comments on a photo :
-app.route("/update/int:id", methods=["PUT"])
-
-Logged in user should be able to delete their comment from a photo :
-app.route("/delete/int:id", methods=["DELETE"])
-
-Favorites-
-Get all favorite photos for the logged in User :
-app.route('/all')
-
-Logged in user should be able to favorite a photo :
-app.route('/int:id', methods=["POST"])
-
-Logged in user should be able to unfavorite a photo :
-app.route('/int:id', methods=["DELETE"])
+* Logged in should be able to remove a song from a playlist.  
+app.route("/api/playlists/:playlistId/:songId", methods=["DELETE"]).
