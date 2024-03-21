@@ -11,13 +11,13 @@
 * Logged in user should be able to delete their uploaded songs.  
 
 ## Comments. 
-* Logged in users should be able to view all comments on a song.   
+* Users should be able to view all comments on a song.   
 * Logged in users should be able to create new comments on a song.  
-* Logged in users should be able to update their comments on a song.  
+* Logged in users should be able to update their comment on a song.  
 * Logged in users should be able to delete their comment from a song.  
 
 ## Likes. 
-* Logged in users should be able to view the likes on a song.  
+* Users should be able to view the likes on a song.  
 * Logged in users should be able to like a song.  
 * Logged in users should be able to unlike a song.  
 
