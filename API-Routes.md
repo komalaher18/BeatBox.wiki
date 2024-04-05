@@ -1,3 +1,84 @@
+### All endpoints that require authentication
+
+All endpoints that require a current user to be logged in.
+
+- Request: endpoints that require authentication
+- Error Response: Require authentication
+
+  - Status Code: 401
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Authentication required"
+    }
+    ```
+
+### All endpoints that require proper authorization
+
+All endpoints that require authentication and the current user does not have the
+correct role(s) or permission(s).
+
+- Request: endpoints that require proper authorization
+- Error Response: Require proper authorization
+
+  - Status Code: 403
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Forbidden"
+    }
+    ```
+
+### Get the Current User
+
+Returns the information about the current user that is logged in.
+
+- Require Authentication: true
+- Request
+
+  - Method: GET
+  - URL: /api/session
+  - Body: none
+
+- Successful Response when there is a logged in user
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "user": {
+        "id": 1,
+        "firstName": "John",
+        "lastName": "Smith",
+        "email": "john.smith@gmail.com",
+        "username": "JohnSmith"
+      }
+    }
+    ```
+
+- Successful Response when there is no logged in user
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "user": null
+    }
+    ```
+
+
 ### Log In a User
 
 Logs in a current user with valid credentials and returns the current user's
@@ -232,7 +313,51 @@ Returns all the songs of the current user.
         }
       ]
     }
+    ```  
+### Get details of a Spot from an id
+
+Returns the details of a spot specified by its id.
+
+- Require Authentication: false
+- Request
+
+  - Method: GET
+  - URL: /api/songs/:songId
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+          "id": 1,
+          "title": "Walkman",
+          "genere": "Hip-hop",
+          "songUrl": "song URL",
+          "userId": 1,
+          "songImage": "song image",
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36",
+        }
     ```
+
+- Error response: Couldn't find a Song with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Song couldn't be found"
+    }
+    ```
+
 
 ### Upload New Song
 
