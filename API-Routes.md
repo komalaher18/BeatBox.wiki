@@ -314,9 +314,9 @@ Returns all the songs of the current user.
       ]
     }
     ```  
-### Get details of a Spot from an id
+### Get details of a Song from an id
 
-Returns the details of a spot specified by its id.
+Returns the details of a song specified by its id.
 
 - Require Authentication: false
 - Request
@@ -819,8 +819,143 @@ Delete an existing comment.
     {
       "message": "Song Unliked successfully"
     }
-    ``` 
+    ```  
+## Playlists 
 
+### Get all Playlists of the currentuser.
+
+Returns Playlists of the currentuser.
+
+- Require Authentication: true
+- Request
+
+  - Method: GET
+  - URL: /api/playlists
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "Playlists": [
+        {
+          "id": 1,
+          "title": "Playlist 1",
+          "userId": 1,
+          "playlistImage": "playlist image",
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36",
+        }
+      ]
+    }
+    ```  
+### Add a song to a Playlist
+
+
+- Require Authentication: true
+- Require proper authorization: The playlist must belong to the current user
+- Request
+
+  - Method: POST
+  - URL: /api/playlists/:playlistId
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "songId": 1,
+      "playlistId": 2
+    }
+    ```
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "songId": 1,
+      "playlistId": 2,
+      "createdAt": "2021-11-19 20:39:36",
+      "updatedAt": "2021-11-19 20:39:36",
+
+    }
+    ```
+
+- Error response: Couldn't find a Playlist with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Playlist couldn't be found"
+    }
+    ``` 
+- Error Response: Body validation error
+
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Bad Request", 
+      "errors": {
+        "songId": "This already added to the list",
+      }
+    }
+    ```  
+### Delete a Song from playlist
+
+Deletes Song from playlist
+
+- Require Authentication: true
+- Require proper authorization: Playlist must belong to the current user
+- Request
+
+  - Method: DELETE
+  - URL: /api/playlists/:playlistId/:songId
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Song Successfully Removed"
+    }
+    ```
+
+- Error response: Couldn't find a Song with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Song couldn't be found"
+    }
+    ```
 
 
 
