@@ -535,10 +535,9 @@ Deletes an existing song.
 
 ## COMMENTS
 
-### Get all Comments of the Current User
+### Get all Comments for song by its id
 
-Returns all the comments written by the current user.
-
+Returns all the comments for song by its id
 - Require Authentication: true
 - Request
 
