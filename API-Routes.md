@@ -630,9 +630,9 @@ Delete an existing comment.
       "message": "Comment couldn't be found"
     }
     ``` 
-### Likes
+## Likes
 
-Get all Likes for a song specified by id.
+### Get all Likes for a song specified by id.
 
 - Require Authentication: true
 - Require proper authorization: login-required
@@ -649,7 +649,7 @@ Get all Likes for a song specified by id.
     - Content-Type: application/json
   - Body: none 
 
-##Like a song specified by id.
+### Like a song specified by id.
 
 - Require Authentication: true
 - Require proper authorization: login-required
@@ -673,7 +673,7 @@ Get all Likes for a song specified by id.
     ``` 
 
 
-##Unlike a song specified by id.
+### Unlike a song specified by id.
 
 - Require Authentication: true
 - Require proper authorization: login-required
