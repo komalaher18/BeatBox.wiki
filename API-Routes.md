@@ -286,7 +286,7 @@ Creates and returns a new song.
 
     ```json
     {
-      "message": "Bad Request,
+      "message": "Bad Request",
       "errors": {
         "title": "Title required for song",
         "genre": "Select a genre"
@@ -330,7 +330,7 @@ Updates and returns an existing song.
     ```json
     {
       "id": 1,
-      "title": "Walkman,
+      "title": "Walkman",
       "genere": "Hip-hop",
       "songUrl": "song URL",
       "userId": 1,
