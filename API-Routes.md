@@ -199,7 +199,7 @@ Returns all the songs.
     }
     ```  
 
-### Get all Songs owned by the Current User
+### Get all Songs of the Current User
 
 Returns all the songs of the current user.
 
