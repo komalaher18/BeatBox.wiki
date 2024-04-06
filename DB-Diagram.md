@@ -1,1 +1,1 @@
-<img width="668" alt="Screenshot 2024-04-03 at 10 22 00 PM" src="https://github.com/komalaher18/BeatBox/assets/126215403/a4d201e0-0be7-4274-91bb-5eb562f7415e">
+![Screenshot 2024-04-06 at 10 37 33 AM](https://github.com/komalaher18/BeatBox/assets/126215403/c48d5ee2-3975-40f1-8b29-ea3ad343d391)
